@@ -21,7 +21,6 @@ return new class extends Migration
             $table->string('telephone')->nullable();
             $table->string('photo_path')->nullable();
             $table->foreignId('role_id')->constrained('roles');
-            $table->boolean('is_active')->default(false);
             $table->date('birthdate');
             $table->rememberToken();
             $table->timestamps();
